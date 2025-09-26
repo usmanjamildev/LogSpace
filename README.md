@@ -1,4 +1,4 @@
-# React Blog Application
+# LogSpace Blog Application
 
 A modern blog application built with React (Vite) frontend and Flask API backend.
 
@@ -25,7 +25,7 @@ A modern blog application built with React (Vite) frontend and Flask API backend
 - JWT authentication
 - File upload support
 - RESTful API design
-- SQLite database
+- PostgreSQL database
 
 ## Setup Instructions
 
@@ -56,7 +56,7 @@ The backend will run on `http://localhost:5000`
 
 ### Frontend Setup
 
-1. Navigate to the frontend directory (root):
+1. Navigate to the Blogapp directory (root):
    \`\`\`bash
    npm install
    \`\`\`
@@ -89,23 +89,20 @@ The frontend will run on `http://localhost:3000`
 - `POST /api/account/upload-picture` - Upload profile picture (auth required)
 
 ## Project Structure
-
 \`\`\`
 ├── backend/
 │   ├── __init__.py
 │   ├── models.py
 │   ├── routes.py
 │   ├── requirements.txt
-│   └── static/profile_pics/
-├── src/
+├── Blogapp/src/
 │   ├── components/
 │   ├── contexts/
 │   ├── hooks/
 │   ├── pages/
 │   ├── utils/
 │   └── App.jsx
-├── public/
-└── package.json
+├── run.py
 \`\`\`
 
 ## Contributing
@@ -115,6 +112,3 @@ The frontend will run on `http://localhost:3000`
 3. Make your changes
 4. Submit a pull request
 
-## License
-
-This project is open source and available under the MIT License.
