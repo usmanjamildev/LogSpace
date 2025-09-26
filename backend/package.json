@@ -1,0 +1,15 @@
+{
+  "name": "flask-blog-backend",
+  "version": "1.0.0",
+  "description": "Flask backend for React blog application",
+  "main": "run.py",
+  "scripts": {
+    "start": "python run.py",
+    "dev": "python run.py"
+  },
+  "dependencies": {},
+  "devDependencies": {},
+  "keywords": ["flask", "blog", "api", "python"],
+  "author": "Your Name",
+  "license": "MIT"
+}
